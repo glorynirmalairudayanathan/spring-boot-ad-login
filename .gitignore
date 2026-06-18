@@ -1,0 +1,54 @@
+# Maven
+target/
+*.jar
+*.war
+*.ear
+*.pom
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.flattened-pom.xml
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build
+out/
+build/
+.gradle/
+*.class
+
+# Logs
+*.log
+*.log.*
+log/
+logs/
+
+# Spring
+.spring/
+.springBeans
+*.bak
+.sts4-cache/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.*.local
